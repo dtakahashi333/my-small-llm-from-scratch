@@ -1,0 +1,87 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# =========================
+# Virtual environments
+# =========================
+.venv/
+.venv*/
+venv/
+env/
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# macOS
+# =========================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# MLX / Model checkpoints
+# =========================
+checkpoints/
+*.safetensors
+*.npz
+*.gguf
+*.pt
+*.pth
+*.ckpt
+
+# =========================
+# Training logs
+# =========================
+logs/
+*.log
+runs/
+wandb/
+
+# =========================
+# Dataset
+# =========================
+data/raw/*
+data/processed/*
+
+# Keep directory structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# =========================
+# Tokenizer artifacts
+# =========================
+# Keep training scripts, ignore generated tokenizer
+tokenizer/tokenizer.json
+tokenizer/vocab.json
+tokenizer/merges.txt
+
+# =========================
+# Build artifacts
+# =========================
+build/
+dist/
+*.egg-info/
